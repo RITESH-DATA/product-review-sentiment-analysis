@@ -25,12 +25,33 @@ Balanced dataset:
 
 📊 Exploratory Data Analysis
 
+Review Length Distribution
+
 ![Review Length Distribution](images/review_length_distribution.png)
+
+
+Positive Review Word Cloud
+
+![Positive Word Cloud](images/positive_wordcloud.png)
 
 
 Negative Review Word Cloud
 
-Negative Word Cloud
+![Negative Word Cloud](images/negative_wordcloud.png)
+
+
+Confusion Matrix
+
+![Confusion Matrix](images/confusion_matrix.png)
+
+
+Model Comparison
+
+![Model Comparison](images/model_comparison.png)
+
+
+
+
 
 🧹 Text Preprocessing
 
