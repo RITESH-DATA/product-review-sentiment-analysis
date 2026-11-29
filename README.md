@@ -25,12 +25,10 @@ Balanced dataset:
 
 📊 Exploratory Data Analysis
 
-Review Length Distribution
-Review Length Distribution
+!
+[Review Length Distribution]
+(images/review_length_distribution.png)
 
-Positive Review Word Cloud
-
-Positive Word Cloud
 
 Negative Review Word Cloud
 
