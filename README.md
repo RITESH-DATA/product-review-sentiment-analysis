@@ -117,8 +117,6 @@ product-review-sentiment-analysis/
 │
 ├── data/
 ├── images/
-├── models/
-├── notebooks/
 ├── src/
 ├── README.md
 └── requirements.txt
