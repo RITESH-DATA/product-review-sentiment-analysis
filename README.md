@@ -25,9 +25,7 @@ Balanced dataset:
 
 📊 Exploratory Data Analysis
 
-!
-[Review Length Distribution]
-(images/review_length_distribution.png)
+![Review Length Distribution](images/review_length_distribution.png)
 
 
 Negative Review Word Cloud
